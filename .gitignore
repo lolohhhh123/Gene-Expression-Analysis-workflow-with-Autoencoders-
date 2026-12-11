@@ -1,0 +1,17 @@
+# data and results are not tracked
+data/*.csv
+normalized_symbols/
+mice_aging/
+mice_aging_norm/
+processed_*/
+results/
+results_processed/
+logs/
+*.npy
+*.pth
+*.h5
+*.soft
+*.soft.gz
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,16 @@
+# Dataset <TAB> platform.
+#
+# Only datasets whose identifiers are probe IDs need an entry here; datasets already
+# annotated with gene symbols need none. The platform accession can be read from the GEO
+# series page or from the !Series_platform_id field of the series matrix.
+#
+# The mapping stage can also detect the platform automatically from the probe hit rate
+# (--auto), in which case this file is optional.
+
+# ---- Affymetrix HG-U133A ----
+GSE1297	GPL96
+
+# ---- Affymetrix HG-U133 Plus 2.0 ----
+GSE16759	GPL570
+GSE18309	GPL570
+GSE28146	GPL570

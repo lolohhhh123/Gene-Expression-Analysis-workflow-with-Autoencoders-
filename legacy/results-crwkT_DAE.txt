@@ -1,0 +1,5 @@
+Genes in both: 18113
+Top 500 median kTotal = 0.02, p = 0.5987
+Top 50: median kTotal = 0.00, p = 0.9893
+Top 200: median kTotal = 0.01, p = 0.9111
+Top 500: median kTotal = 0.02, p = 0.5970

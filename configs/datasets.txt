@@ -1,0 +1,25 @@
+# Datasets used for the per-dataset training and the AD-specific analyses.
+# One dataset name per line, without the file extension.
+# Leave this file empty or omit --datasets to use every matrix in the input directory.
+
+# ---- human AD (20 datasets) ----
+GDS2601
+GSE1297
+GSE13214
+GSE15222
+GSE16759
+GSE18309
+GSE193391
+GSE26927
+GSE28146
+GSE29378
+GSE32645
+GSE37263
+GSE37264
+GSE39420
+GSE4226
+GSE4227
+GSE4229
+GSE85426
+GSE93885
+GSE122063

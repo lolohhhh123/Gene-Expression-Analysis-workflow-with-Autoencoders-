@@ -1,0 +1,13 @@
+# Dataset <TAB> study family.
+#
+# Several GEO series are re-uploads of the same experiment. When a family is declared
+# here, --one_per_family keeps only the series with the largest sample size so that the
+# same samples do not enter an aggregation twice.
+#
+# GSE4226, GSE4227, GSE4229 and GDS2601 are four accessions of the same cohort and are
+# therefore treated as one family.
+
+GSE4226	GSE422x
+GSE4227	GSE422x
+GSE4229	GSE422x
+GDS2601	GSE422x

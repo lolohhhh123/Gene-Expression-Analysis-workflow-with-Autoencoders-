@@ -1,10 +1,32 @@
-tensorflow>=2.8.0
+# DAE-Lin revision — Python dependencies
+#
+# Versions in the first section are those used for the analyses reported in the
+# manuscript. The ranges are deliberately loose where the code does not depend on a
+# specific behaviour, and pinned where a newer release is known to change results.
+#
+# Tested with Python 3.10 on Linux.
+
+# ---- core pipeline ---------------------------------------------------------
+torch>=2.0.0
+numpy>=1.21.0,<2.0
 pandas>=1.4.0
-numpy>=1.21.0
 scikit-learn>=1.0.0
 openpyxl>=3.0.0
+tqdm>=4.64.0
+
+# ---- figures ---------------------------------------------------------------
 matplotlib>=3.5.0
 seaborn>=0.11.0
-jupyter>=1.0.0
-tqdm>=4.64.0
-torch>=2.0.0
+
+# ---- gene-set enrichment (only needed for the GSEA stage) ------------------
+gseapy>=1.3.0
+
+# ---- optional: reproducing the deep-learning baselines ---------------------
+# run_ldvae.py (LinearSCVI) and run_vega.py need scvi-tools and pytorch-lightning.
+# They are not required for any DAE-Lin result and are listed separately so that the
+# core pipeline can be installed without them.
+# scvi-tools>=0.20.0
+# pytorch-lightning>=1.9.0
+
+# ---- optional: legacy notebooks -------------------------------------------
+# jupyter>=1.0.0
